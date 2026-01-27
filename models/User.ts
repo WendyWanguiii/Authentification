@@ -7,6 +7,7 @@ const UserSchema = new Schema({
     required: [true, "Email is required"],
     lowercase: true,
   },
+  
   password: {
     type: String,
     required: [true, "Password is required"],
